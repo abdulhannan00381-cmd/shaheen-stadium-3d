@@ -1,0 +1,17 @@
+node_modules
+.next*
+out*
+*.tsbuildinfo
+shots
+preview
+
+.env*
+.hostinger
+__pycache__
+
+# frames from the reference video
+docs/reference-frames.jpg
+
+# internal working notes
+docs/AGENT_RULES.md
+docs/JUDGE_RULES.md
